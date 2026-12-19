@@ -1,0 +1,609 @@
+{
+ "extraits": [
+  {
+   "cle": "1-galop-charge",
+   "titre": "Du galop à la charge dans l’armée",
+   "fichier_A": "audio/extraits/1-galop-charge-A.m4a",
+   "fichier_B": "audio/extraits/1-galop-charge-B.m4a",
+   "duree_A": 42.49,
+   "duree_B": 42.23,
+   "crete_A": -1.49,
+   "crete_B": -2.27,
+   "niveau_A": -17.87,
+   "niveau_B": -19.69,
+   "reperes": [
+    {
+     "t_A": 2.0,
+     "t_B": 2.0,
+     "texte": "Départ au galop"
+    },
+    {
+     "t_A": 32.49,
+     "t_B": 32.23,
+     "texte": "La charge entre dans l’armée"
+    },
+    {
+     "t_A": 34.09,
+     "t_B": 33.66,
+     "texte": "Les généraux chargent"
+    },
+    {
+     "t_A": 42.41,
+     "t_B": 42.04,
+     "texte": "Le colosse approche"
+    }
+   ]
+  },
+  {
+   "cle": "2-corde-chute",
+   "titre": "La corde aux jambes, la chute, la reprise",
+   "fichier_A": "audio/extraits/2-corde-chute-A.m4a",
+   "fichier_B": "audio/extraits/2-corde-chute-B.m4a",
+   "duree_A": 41.82,
+   "duree_B": 23.7,
+   "crete_A": 0.03,
+   "crete_B": -3.63,
+   "niveau_A": -12.44,
+   "niveau_B": -17.56,
+   "reperes": [
+    {
+     "t_A": 3.0,
+     "t_B": 3.0,
+     "texte": "La corde se plante dans les jambes"
+    },
+    {
+     "t_A": 16.43,
+     "t_B": 16.48,
+     "texte": "La boucle se ferme"
+    },
+    {
+     "t_A": 17.33,
+     "t_B": 17.34,
+     "texte": "L’impact de la chute"
+    },
+    {
+     "t_A": 35.82,
+     "t_B": 17.7,
+     "texte": "La reprise de la musique"
+    }
+   ]
+  },
+  {
+   "cle": "3-escalade",
+   "titre": "Une minute d’escalade, coups manqués et réussis",
+   "fichier_A": "audio/extraits/3-escalade-A.m4a",
+   "fichier_B": "audio/extraits/3-escalade-B.m4a",
+   "duree_A": 60.0,
+   "duree_B": 60.0,
+   "crete_A": -0.7,
+   "crete_B": -3.63,
+   "niveau_A": -14.63,
+   "niveau_B": -18.82,
+   "reperes": [
+    {
+     "t_A": 10.0,
+     "t_B": 10.0,
+     "texte": "Premier coup réussi"
+    },
+    {
+     "t_A": null,
+     "t_B": 11.0,
+     "texte": "Coup réussi n° 2"
+    },
+    {
+     "t_A": null,
+     "t_B": 12.0,
+     "texte": "Coup réussi n° 3"
+    },
+    {
+     "t_A": null,
+     "t_B": 40.0,
+     "texte": "Coup réussi n° 4"
+    },
+    {
+     "t_A": null,
+     "t_B": 41.0,
+     "texte": "Coup réussi n° 5"
+    },
+    {
+     "t_A": null,
+     "t_B": 42.0,
+     "texte": "Coup réussi n° 6"
+    }
+   ]
+  },
+  {
+   "cle": "4-mort-deuil",
+   "titre": "Les derniers coups, la mort et 25 s de deuil",
+   "fichier_A": "audio/extraits/4-mort-deuil-A.m4a",
+   "fichier_B": "audio/extraits/4-mort-deuil-B.m4a",
+   "duree_A": 43.53,
+   "duree_B": 56.43,
+   "crete_A": -1.77,
+   "crete_B": -5.45,
+   "niveau_A": -17.96,
+   "niveau_B": -19.99,
+   "reperes": [
+    {
+     "t_A": 3.0,
+     "t_B": 3.0,
+     "texte": "Les derniers coups"
+    },
+    {
+     "t_A": null,
+     "t_B": 5.0,
+     "texte": "Le dernier coup"
+    },
+    {
+     "t_A": 18.0,
+     "t_B": 30.92,
+     "texte": "Mort du colosse"
+    },
+    {
+     "t_A": 18.53,
+     "t_B": 31.43,
+     "texte": "Entrée du deuil"
+    }
+   ]
+  },
+  {
+   "cle": "partie-entiere",
+   "titre": "La partie entière, pour juger la fatigue",
+   "fichier_A": "audio/extraits/partie-entiere-A.m4a",
+   "fichier_B": "audio/extraits/partie-entiere-B.m4a",
+   "duree_A": 167.06,
+   "duree_B": 166.34,
+   "crete_A": null,
+   "crete_B": null,
+   "niveau_A": null,
+   "niveau_B": null,
+   "reperes": [
+    {
+     "t_A": 17.29,
+     "t_B": 17.74,
+     "texte": "Départ au galop"
+    },
+    {
+     "t_A": 47.79,
+     "t_B": 47.95,
+     "texte": "Arrivée sur l'armée"
+    },
+    {
+     "t_A": 57.84,
+     "t_B": 58.11,
+     "texte": "Le colosse est proche"
+    },
+    {
+     "t_A": 61.83,
+     "t_B": 62.06,
+     "texte": "Le colosse tombe, pris dans la corde"
+    },
+    {
+     "t_A": 137.1,
+     "t_B": 136.77,
+     "texte": "Mort du colosse"
+    },
+    {
+     "t_A": 137.63,
+     "t_B": 137.28,
+     "texte": "Le deuil commence"
+    }
+   ]
+  }
+ ],
+ "mesures": [
+  {
+   "groupe": "partie",
+   "titre": "Crête vraie de la partie entière",
+   "A": 0.03,
+   "B": -2.27,
+   "unite": "dBTP"
+  },
+  {
+   "groupe": "partie",
+   "titre": "Plus grand échantillon de la partie entière",
+   "A": 0.0,
+   "B": -2.3,
+   "unite": "dBFS"
+  },
+  {
+   "groupe": "partie",
+   "titre": "Échantillons écrêtés, à pleine échelle",
+   "A": 2.0,
+   "B": 0.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "partie",
+   "titre": "Volume perçu de la partie entière",
+   "A": -15.17,
+   "B": -19.36,
+   "unite": "LUFS"
+  },
+  {
+   "groupe": "partie",
+   "titre": "Niveau le plus haut de la sortie, seconde par seconde",
+   "A": -9.6,
+   "B": -15.4,
+   "unite": "dB"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Accents musicaux de l'épée, toute la partie",
+   "A": 25.0,
+   "B": 4.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Accents de l'épée après la mort du colosse",
+   "A": 0.0,
+   "B": 0.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Part du temps où le tambour des pas s'entend, de la chute à la mort",
+   "A": 67.2,
+   "B": 72.1,
+   "unite": "%"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Retours des cuivres pendant l'escalade",
+   "A": 1.0,
+   "B": 2.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Secondes d'escalade où les cuivres jouent",
+   "A": 9.0,
+   "B": 1.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Coups réussis sur le colosse",
+   "A": 3.0,
+   "B": 6.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "jeu",
+   "titre": "Glissades du héros",
+   "A": 1.0,
+   "B": 2.0,
+   "unite": "nombre"
+  },
+  {
+   "groupe": "moment-chevauchee",
+   "titre": "Tout le son (la sortie)",
+   "A": -22.7,
+   "B": -22.4,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chevauchee",
+   "titre": "Musique : couches",
+   "A": -23.1,
+   "B": -22.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chevauchee",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -32.4,
+   "B": -33.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chevauchee",
+   "titre": "Ambiance",
+   "A": -43.8,
+   "B": -43.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Tout le son (la sortie)",
+   "A": -15.0,
+   "B": -18.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Musique : couches",
+   "A": -15.8,
+   "B": -20.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Musique : accents des coups",
+   "A": -29.1,
+   "B": -28.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -30.5,
+   "B": -28.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Musique : tambour des pas du colosse",
+   "A": -28.7,
+   "B": -33.3,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Cheval (voix, charge, selle)",
+   "A": -32.0,
+   "B": -29.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Héros : épée",
+   "A": -33.7,
+   "B": -33.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-arrivee",
+   "titre": "Ambiance",
+   "A": -42.6,
+   "B": -42.9,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Tout le son (la sortie)",
+   "A": -13.2,
+   "B": -17.8,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Musique : couches",
+   "A": -15.0,
+   "B": -19.9,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Musique : tambour des pas du colosse",
+   "A": -21.4,
+   "B": -25.2,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Héros : épée",
+   "A": -27.3,
+   "B": -44.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -33.0,
+   "B": -29.2,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Musique : accents des coups",
+   "A": -29.5,
+   "B": -48.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Cheval (voix, charge, selle)",
+   "A": -33.5,
+   "B": -30.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Ambiance",
+   "A": -44.0,
+   "B": -44.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-corde",
+   "titre": "Héros : arc et flèches",
+   "A": -70.9,
+   "B": -78.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Tout le son (la sortie)",
+   "A": -13.8,
+   "B": -19.5,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Musique : couches",
+   "A": -14.3,
+   "B": -22.8,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Colosse (pierre, chute)",
+   "A": -28.1,
+   "B": -24.3,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Musique : tambour des pas du colosse",
+   "A": -27.8,
+   "B": -29.9,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -29.9,
+   "B": -31.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Héros : épée",
+   "A": -30.2,
+   "B": -60.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-chute",
+   "titre": "Ambiance",
+   "A": -41.9,
+   "B": -42.9,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Tout le son (la sortie)",
+   "A": -15.3,
+   "B": -20.9,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Musique : couches",
+   "A": -17.0,
+   "B": -23.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Musique : tambour des pas du colosse",
+   "A": -20.9,
+   "B": -25.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Héros : épée",
+   "A": -29.0,
+   "B": -33.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -35.1,
+   "B": -33.1,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Musique : accents des coups",
+   "A": -44.4,
+   "B": -37.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Ambiance",
+   "A": -43.0,
+   "B": -43.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-escalade",
+   "titre": "Héros : arc et flèches",
+   "A": -49.8,
+   "B": -51.4,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-mort",
+   "titre": "Tout le son (la sortie)",
+   "A": -20.7,
+   "B": -23.0,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-mort",
+   "titre": "Musique : couches",
+   "A": -22.1,
+   "B": -24.3,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-mort",
+   "titre": "Musique : deuil (mort du colosse)",
+   "A": -22.6,
+   "B": -24.5,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-mort",
+   "titre": "Colosse (pierre, chute)",
+   "A": -35.6,
+   "B": -36.2,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-mort",
+   "titre": "Ambiance",
+   "A": -41.6,
+   "B": -43.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Tout le son (la sortie)",
+   "A": -21.5,
+   "B": -22.6,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Musique : couches",
+   "A": -22.7,
+   "B": -24.3,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Musique : deuil (mort du colosse)",
+   "A": -22.9,
+   "B": -23.7,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Pas, sabots, chutes du héros",
+   "A": -35.3,
+   "B": -40.8,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Colosse (pierre, chute)",
+   "A": -37.8,
+   "B": -36.2,
+   "unite": "dB"
+  },
+  {
+   "groupe": "moment-deuil",
+   "titre": "Ambiance",
+   "A": -42.9,
+   "B": -43.5,
+   "unite": "dB"
+  }
+ ]
+}
