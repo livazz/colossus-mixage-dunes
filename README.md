@@ -33,8 +33,9 @@ Une partie entière de la bataille des dunes de Colossus, jouée à la souris et
 
 ## Dans ce dépôt
 
-- `index.html` : la page complète (déroulé, graphiques, journal des événements, sons joués).
+- `index.html` : la page complète (lecteur de la musique de la partie, déroulé, graphiques, journal des événements, sons joués).
 - `donnees/deroule.json` : le relevé, seconde par seconde.
 - `images/` : deux vues du jeu pendant la partie.
+- `audio/` et `donnees/partition.json` : la musique de la partie, rejouée dans la page par le bouton « Écouter la partie » (une reconstitution à partir du relevé, la musique seule, sans les bruitages).
 
 L'IA n'entend pas : tout vient de mesures. Rien n'a été changé dans le jeu pour ce relevé.
